@@ -49,7 +49,7 @@ main {
 h1 {
     font-family: 'Cherry Bomb One', cursive;
     font-size: 50px;
-    color: #542c20;
+    color: #f23b5d;
     margin-top: 35px;
     margin-bottom: 10px;
 }
@@ -63,43 +63,58 @@ main h2 {
     margin-top: 20px;
 }
 
-
-/* Cookie policy */
+/* Cookie policy box */
 
 .cookie-policy {
-    margin-top: 50px;
+    background-color: #d8aa8a;
+    border: 3px solid #603626;
+    border-radius: 20px;
+    padding: 25px;
+    max-width: 450px;
+    margin: 45px auto;
+    box-shadow: 4px 4px 0px #603626;
 }
 
 .cookie-policy p {
-    font-size: 25px;
+    font-size: 32px;
+    margin-top: 0;
+    margin-bottom: 20px;
 }
-
-main img {
-    width: 900px;
-    max-width: 90%;
-    height: auto;
-    margin-top: 20px;
-}
-
-/* Buttons */
 
 .cookie-policy button {
-    background-color: #603626;
-    color: #fbd7de;
+    background-color: #fbd7de;
+    color: #a94759;
     border: none;
-    padding: 12px 35px;
+    padding: 14px 35px;
     font-family: 'Patrick Hand', cursive;
-    font-size: 20px;
-    margin: 10px;
+    font-size: 23px;
+    margin: 8px;
     cursor: pointer;
-    border-radius: 8px;
+    border-radius: 10px;
 }
 
+.about-grid {
+    columns: 3;
+    column-gap: 15px;
+    max-width: 850px;
+    margin: 30px auto;
+}
 
-/* Button hover effect */
+.about-item {
+    break-inside: avoid;
+    margin-bottom: 15px;
+}
 
-.cookie-policy button:hover {
-    background-color: #89583f;
+.about-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 12px;
+}
+
+.about-item p {
+    text-align: center;
+    color: #a94759;
 }
 
 /* Responsive design for smaller screens */
