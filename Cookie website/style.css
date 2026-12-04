@@ -1,0 +1,154 @@
+/* General page styling */
+
+body {
+    background-color: #fbd7de;
+    font-family: 'Patrick Hand', cursive;
+    color: #4b281e;
+    margin: 0;
+    text-align: center;
+}
+
+
+/* Navigation bar */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    border-bottom: 2px solid #6b3828;
+}
+
+header h2 {
+    font-family: 'Cherry Bomb One', cursive;
+    font-size: 28px;
+    margin: 0;
+}
+
+nav a {
+    color: #4b281e;
+    text-decoration: none;
+    font-size: 23px;
+    margin-left: 25px;
+}
+
+nav a:hover {
+    color: #a66b52;
+}
+
+
+/* Main homepage */
+
+main {
+    margin-top: 100px;
+}
+
+
+/* Welcome heading */
+
+h1 {
+    font-family: 'Cherry Bomb One', cursive;
+    font-size: 50px;
+    color: #542c20;
+    margin-top: 35px;
+    margin-bottom: 10px;
+}
+
+
+/* Subtitle */
+
+main h2 {
+    font-size: 32px;
+    color: #80513d;
+    margin-top: 20px;
+}
+
+
+/* Cookie policy */
+
+.cookie-policy {
+    margin-top: 50px;
+}
+
+.cookie-policy p {
+    font-size: 25px;
+}
+
+
+/* Buttons */
+
+.cookie-policy button {
+    background-color: #603626;
+    color: #fbd7de;
+    border: none;
+    padding: 12px 35px;
+    font-family: 'Patrick Hand', cursive;
+    font-size: 20px;
+    margin: 10px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+
+/* Button hover effect */
+
+.cookie-policy button:hover {
+    background-color: #89583f;
+}
+
+/* Responsive design for smaller screens */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        font-size: 18px;
+    }
+
+    header {
+        padding: 15px;
+        flex-wrap: wrap;
+    }
+
+    header h2 {
+        font-size: 24px;
+    }
+
+    nav a {
+        font-size: 18px;
+        margin-left: 10px;
+    }
+
+    main {
+        margin-top: 50px;
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 35px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    p {
+        font-size: 18px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    button {
+        font-size: 18px;
+        padding: 10px 20px;
+    }
+
+    main {
+        margin-top: 40px;
+        padding: 15px;
+        padding-bottom: 30px;
+        min-height: auto;
+    }
+}
