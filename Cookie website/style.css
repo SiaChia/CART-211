@@ -74,6 +74,12 @@ main h2 {
     font-size: 25px;
 }
 
+main img {
+    width: 900px;
+    max-width: 90%;
+    height: auto;
+    margin-top: 20px;
+}
 
 /* Buttons */
 
