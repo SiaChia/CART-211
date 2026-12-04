@@ -28,7 +28,7 @@ header h2 {
 nav a {
     color: #4b281e;
     text-decoration: none;
-    font-size: 23px;
+    font-size: 28px;
     margin-left: 25px;
 }
 
@@ -115,6 +115,39 @@ main h2 {
 .about-item p {
     text-align: center;
     color: #a94759;
+    font-size: 23px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+main>p {
+    font-size: 23px;
+    line-height: 1.6;
+    margin: 20px auto;
+    max-width: 750px;
+}
+
+/* Cookie image hover effect */
+.about-item img {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-item img:hover {
+    transform: translateY(-8px) scale(1.04);
+    box-shadow: 0 8px 18px #f24271;
+}
+
+/* Button hover effect */
+
+button:hover {
+    background-color: #f23b5d;
+    color: white;
+    transform: scale(1.05);
+    transition: 0.3s ease;
+}
+
+button:active {
+    transform: scale(0.95);
 }
 
 /* Responsive design for smaller screens */
