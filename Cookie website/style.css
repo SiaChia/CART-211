@@ -37,14 +37,14 @@ nav a:hover {
 }
 
 
-/* Main homepage */
+/* Main page styling */
 
 main {
     margin-top: 100px;
 }
 
 
-/* Welcome heading */
+/* Main heading */
 
 h1 {
     font-family: 'Cherry Bomb One', cursive;
@@ -55,7 +55,7 @@ h1 {
 }
 
 
-/* Subtitle */
+/* Subtitles */
 
 main h2 {
     font-size: 32px;
@@ -63,10 +63,11 @@ main h2 {
     margin-top: 20px;
 }
 
+
 /* Cookie policy box */
 
 .cookie-policy {
-    background-color: #d8aa8a;
+    background-color: #c9a58b;
     border: 3px solid #603626;
     border-radius: 20px;
     padding: 25px;
@@ -81,17 +82,42 @@ main h2 {
     margin-bottom: 20px;
 }
 
+
+/* Cookie policy buttons */
+
 .cookie-policy button {
-    background-color: #fbd7de;
-    color: #a94759;
-    border: none;
-    padding: 14px 35px;
+    background-color: #f7a8bd;
+    color: #4b281e;
+    border: 2px solid #a94759;
+    border-radius: 15px;
+    padding: 12px 28px;
     font-family: 'Patrick Hand', cursive;
-    font-size: 23px;
+    font-size: 22px;
     margin: 8px;
     cursor: pointer;
-    border-radius: 10px;
+
+    box-shadow: 0 5px 0 #c94b70;
+    transition: all 0.15s ease;
 }
+
+/* Button hover */
+
+.cookie-policy button:hover {
+    background-color: #f23b5d;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 0 #c94b70;
+}
+
+/* Button click */
+
+.cookie-policy button:active {
+    transform: translateY(4px);
+    box-shadow: 0 1px 0 #c94b70;
+}
+
+
+/* About page image gallery */
 
 .about-grid {
     columns: 3;
@@ -110,6 +136,12 @@ main h2 {
     height: auto;
     display: block;
     border-radius: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-item img:hover {
+    transform: translateY(-8px) scale(1.04);
+    box-shadow: 0 8px 18px #f24271;
 }
 
 .about-item p {
@@ -120,6 +152,29 @@ main h2 {
     margin-bottom: 15px;
 }
 
+
+/* About page description box */
+
+.about-description {
+    background-color: #c9a58b;
+    border: 3px solid #a94759;
+    border-radius: 20px;
+    padding: 25px 35px;
+    max-width: 750px;
+    margin: 50px auto;
+    box-shadow: 5px 5px 0px #603626;
+}
+
+.about-description p {
+    font-size: 24px;
+    line-height: 1.6;
+    color: #4b281e;
+    margin: 15px 0;
+}
+
+
+/* General paragraph styling */
+
 main>p {
     font-size: 23px;
     line-height: 1.6;
@@ -127,30 +182,350 @@ main>p {
     max-width: 750px;
 }
 
-/* Cookie image hover effect */
-.about-item img {
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
 
-.about-item img:hover {
-    transform: translateY(-8px) scale(1.04);
-    box-shadow: 0 8px 18px #f24271;
-}
+/* General button styling */
 
-/* Button hover effect */
-
-button:hover {
-    background-color: #f23b5d;
-    color: white;
-    transform: scale(1.05);
-    transition: 0.3s ease;
+button {
+    transition: all 0.3s ease;
+    cursor: pointer;
 }
 
 button:active {
-    transform: scale(0.95);
+    transform: scale(0.93);
 }
 
-/* Responsive design for smaller screens */
+
+/* Cookie choice layout */
+
+.cookie-choices {
+    display: grid;
+    grid-template-columns: repeat(2, 260px);
+    justify-content: center;
+    gap: 30px 40px;
+    margin: 40px auto;
+}
+
+
+/* Cookie cards */
+
+.cookie-card {
+    background-color: #fff0f2;
+    color: #603626;
+    border: 3px solid #a94759;
+    border-radius: 20px;
+    padding: 15px;
+    width: 260px;
+    height: 290px;
+    font-family: 'Patrick Hand', cursive;
+    font-size: 26px;
+    box-shadow: 5px 5px 0px #603626;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+/* Cookie images */
+
+.cookie-card img {
+    width: 100%;
+    height: 205px;
+    object-fit: contain;
+    display: block;
+}
+
+
+/* Cookie names */
+
+.cookie-card span {
+    display: block;
+    width: 100%;
+}
+
+
+/* Strawberry hover effect */
+
+.strawberry-card:hover {
+    background-color: #f7a8bd;
+    color: white;
+    border-color: #f23b5d;
+    transform: translateY(-8px);
+    box-shadow: 0 8px 18px #f24271;
+}
+
+
+/* Chocolate chip hover effect */
+
+.chocolate-card:hover {
+    background-color: #b98565;
+    color: white;
+    border-color: #603626;
+    transform: translateY(-8px);
+    box-shadow: 0 8px 18px #80513d;
+}
+
+
+/* Question navigation */
+
+.question-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 700px;
+    margin: 70px auto 30px;
+    padding: 15px;
+}
+
+.question-navigation a {
+    background-color: #d8aa8a;
+    color: #603626;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 22px;
+    font-family: 'Patrick Hand', cursive;
+    font-size: 20px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.question-navigation p {
+    font-size: 22px;
+    color: #80513d;
+}
+
+/* Previous button */
+
+.question-navigation a {
+    background-color: #f7a8bd;
+    color: #603626;
+    border: 2px solid #a94759;
+    border-radius: 15px;
+    padding: 12px 25px;
+    font-family: 'Patrick Hand', cursive;
+    font-size: 22px;
+    text-decoration: none;
+    cursor: pointer;
+
+    box-shadow: 0 5px 0 #c94b70;
+
+    transition: all 0.25s ease;
+}
+
+/* Previous button hover glow */
+
+.question-navigation a:hover {
+    background-color: #f23b5d;
+    color: white;
+
+    border-color: #f23b5d;
+
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 5px 0 #c94b70,
+        0 0 12px #f23b5d,
+        0 0 25px #f7a0b5,
+        0 0 40px #f7a0b5;
+}
+
+/* Previous button click */
+
+.question-navigation a:active {
+    transform: translateY(2px);
+
+    box-shadow: 0 2px 0 #c94b70;
+}
+
+/* Chocolate chip cookie cards */
+
+.chocolate-card {
+    background-color: #fff0e8;
+    border: 3px solid #8b5438;
+    border-radius: 20px;
+    padding: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Cookie images */
+
+.chocolate-card img {
+    width: 100%;
+    height: 205px;
+    object-fit: contain;
+}
+
+/* Cookie titles */
+
+.chocolate-card h3 {
+    font-family: 'Patrick Hand', cursive;
+    font-size: 20px;
+    color: #603626;
+    margin: 5px 0;
+    text-align: center;
+    line-height: 1.2;
+}
+
+/* Chocolate hover effect */
+
+.chocolate-card:hover {
+    background-color: #8b5438;
+    border-color: #603626;
+    transform: translateY(-8px);
+    box-shadow:
+        0 0 12px #8b5438,
+        0 0 25px #b87954,
+        0 0 40px #d5a17e;
+}
+
+/* Make text white when hovering */
+
+.chocolate-card:hover h3 {
+    color: white;
+}
+
+/* Texture choices */
+
+.texture-choices {
+    grid-template-columns: repeat(2, 260px);
+}
+
+/* Texture card text */
+
+.texture-choices .cookie-card span {
+    font-size: 24px;
+    text-align: center;
+    color: #603626;
+}
+
+/* Hover text */
+
+.texture-choices .chocolate-card:hover span {
+    color: white;
+}
+
+
+/* Receipt page */
+
+.receipt {
+    background-color: #fff5ed;
+    border: 3px dashed #8b5438;
+    border-radius: 8px;
+    max-width: 450px;
+    margin: 40px auto;
+    padding: 30px;
+    box-shadow: 6px 6px 0px #603626;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.receipt h2 {
+    font-family: 'Cherry Bomb One', cursive;
+    color: #603626;
+    font-size: 28px;
+}
+
+.receipt h3 {
+    font-family: 'Cherry Bomb One', cursive;
+    color: #a94759;
+    font-size: 22px;
+}
+
+.receipt-subtitle {
+    font-size: 16px;
+    color: #80513d;
+}
+
+.receipt-line {
+    border-top: 2px dashed #b98565;
+    margin: 20px 0;
+}
+
+.receipt-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    font-size: 19px;
+    color: #603626;
+    padding: 8px 0;
+    text-align: left;
+}
+
+.receipt-row span:last-child {
+    font-weight: bold;
+    text-align: right;
+}
+
+.personality {
+    font-size: 21px;
+    line-height: 1.5;
+    color: #603626;
+}
+
+.thank-you {
+    font-size: 23px !important;
+}
+
+@media screen and (max-width: 768px) {
+
+    .receipt {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .receipt-row {
+        font-size: 17px;
+    }
+
+    .personality {
+        font-size: 19px;
+    }
+
+}
+
+/* Back to Home button */
+
+.home-button {
+    background-color: #f7a8bd;
+    color: #603626;
+    border: 3px solid #f23b5d;
+    border-radius: 30px;
+    padding: 12px 30px;
+    font-family: 'Cherry Bomb One', cursive;
+    font-size: 20px;
+    margin-top: 20px;
+    cursor: pointer;
+
+    box-shadow: 0 5px 0 #c94b70;
+    transition: all 0.3s ease;
+}
+
+/* Pink glowing hover */
+
+.home-button:hover {
+    background-color: #f23b5d;
+    color: white;
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 5px 0 #c94b70,
+        0 0 12px #f23b5d,
+        0 0 25px #f7a0b5,
+        0 0 40px #f7a0b5;
+}
+
+/* Clicking effect */
+
+.home-button:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 0 #c94b70;
+}
+
+
+/* Responsive design */
 
 @media screen and (max-width: 768px) {
 
@@ -173,15 +548,16 @@ button:active {
     }
 
     main {
-        margin-top: 50px;
+        margin-top: 40px;
         padding: 15px;
+        padding-bottom: 30px;
     }
 
     h1 {
         font-size: 35px;
     }
 
-    h2 {
+    main h2 {
         font-size: 25px;
     }
 
@@ -189,20 +565,43 @@ button:active {
         font-size: 18px;
     }
 
-    img {
-        max-width: 100%;
-        height: auto;
+    .about-grid {
+        columns: 2;
     }
 
-    button {
+    .about-description {
+        padding: 20px;
+        margin: 30px 10px;
+    }
+
+    .about-description p {
+        font-size: 20px;
+    }
+
+    .cookie-choices {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .cookie-card {
+        width: 100%;
+        height: 250px;
+        font-size: 20px;
+        padding: 10px;
+    }
+
+    .cookie-card img {
+        height: 175px;
+    }
+
+    .question-navigation {
+        margin-top: 50px;
+        gap: 10px;
+    }
+
+    .question-navigation a {
+        padding: 10px 15px;
         font-size: 18px;
-        padding: 10px 20px;
     }
 
-    main {
-        margin-top: 40px;
-        padding: 15px;
-        padding-bottom: 30px;
-        min-height: auto;
-    }
 }
